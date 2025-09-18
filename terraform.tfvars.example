@@ -1,0 +1,35 @@
+# Copy this file to terraform.tfvars and fill in your actual values
+# DO NOT commit terraform.tfvars to version control
+
+# API Keys - Required
+anthropic_api_key   = "your-anthropic-api-key-here"
+perplexity_api_key  = "your-perplexity-api-key-here"
+
+# Email Configuration - Required
+email_user     = "your-email@gmail.com"
+email_password = "your-app-password-here"
+email_host     = "smtp.gmail.com"  # Optional, defaults to gmail
+from_email     = "routing@civicstream.io"  # Optional, defaults to this
+
+# Application Configuration - Optional
+api_url     = "https://www.civicstream.io"  # Optional, defaults to this
+domain_name = "civicstream.io"              # Optional, defaults to this
+
+# Cognito Configuration - Optional (uses defaults if not specified)
+cognito_user_pool_name         = "civicstream-user-pool"
+cognito_user_pool_domain       = "civicstream-auth"
+cognito_user_pool_client_name  = "civicstream-web-client"
+
+cognito_callback_urls = [
+  "http://localhost:3000/",
+  "https://civicstream.io/",
+  "https://www.civicstream.io/",
+  "https://test.civicstream.io/"
+]
+
+cognito_logout_urls = [
+  "http://localhost:3000/",
+  "https://civicstream.io/",
+  "https://www.civicstream.io/",
+  "https://test.civicstream.io/"
+]

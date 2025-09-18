@@ -1,0 +1,12 @@
+{
+  "name": "civicstream-upload-handler",
+  "version": "1.0.0",
+  "description": "Lambda function for handling S3 presigned uploads and triggering plan processing",
+  "main": "index.js",
+  "dependencies": {
+    "aws-sdk": "^2.1691.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

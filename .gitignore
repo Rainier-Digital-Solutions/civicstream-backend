@@ -1,0 +1,28 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+terraform.tfvars
+terraform.tfvars.backup
+
+# Lambda function packages
+*.zip
+
+# Node modules
+node_modules/
+
+# Test files and responses
+*test*.json
+*response*.json
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+
+# AWS CLI cache
+.aws/

@@ -1,0 +1,26 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: 'CloudFormation template for CivicStream User Profiles DynamoDB table'
+
+Resources:
+  UserProfilesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: CivicStreamUserProfiles
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: userId
+          AttributeType: S
+      KeySchema:
+        - AttributeName: userId
+          KeyType: HASH
+      Tags:
+        - Key: Project
+          Value: CivicStream
+
+Outputs:
+  UserProfilesTableName:
+    Description: Name of the User Profiles DynamoDB table
+    Value: !Ref UserProfilesTable
+  UserProfilesTableArn:
+    Description: ARN of the User Profiles DynamoDB table
+    Value: !GetAtt UserProfilesTable.Arn
